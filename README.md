@@ -8,7 +8,7 @@ My focus is **machine learning and applied AI**, especially predictive modelling
 
 | Project | Status | What it is | Tech |
 |---|---|---|---|
-| [German Energy Grid Intelligence](https://github.com/Deep-max962/german-energy-grid-pyspark-pipeline) | Completed | Big data pipeline on Germany's energy transition, combining energy time-series, weather and generation-capacity data in a Medallion architecture (Bronze, Silver, Gold) | Python, PySpark |
+| [German Energy Grid Intelligence](https://github.com/Deep-max962/german-energy-grid-pyspark-pipeline) | Completed (group project) | Big data pipeline on Germany's energy transition, combining energy time-series, weather and generation-capacity data in a Medallion architecture (Bronze, Silver, Gold) | Python, PySpark |
 | Brain Stroke Prediction | Completed (group project) | ML workflow on a highly imbalanced healthcare dataset (~5,110 records, ~4.87% stroke cases): preprocessing, class imbalance, classification. *Repository coming soon.* | Python, Pandas, Jupyter |
 | [AI for Precision Medicine](https://github.com/Deep-max962/precision-medicine-multiomics-ai) | In development | Research project combining clinical, transcriptomic and genomic data (TCGA) for patient stratification and outcome prediction, with explainable AI | Python |
 
